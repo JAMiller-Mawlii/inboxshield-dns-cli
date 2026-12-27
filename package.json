@@ -1,0 +1,41 @@
+{
+  "name": "inboxshield-dns-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit email deliverability DNS records (SPF, DKIM, DMARC, MX) over DNS-over-HTTPS.",
+  "type": "module",
+  "bin": {
+    "inboxshield-dns": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node index.mjs mawlii.com"
+  },
+  "keywords": [
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc",
+    "mx",
+    "email-deliverability",
+    "dns-over-https",
+    "cli"
+  ],
+  "author": "J.A. Miller <contact@mawlii.com>",
+  "license": "MIT",
+  "homepage": "https://inboxshield.mawlii.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JAMiller-Mawlii/inboxshield-dns-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JAMiller-Mawlii/inboxshield-dns-cli/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
