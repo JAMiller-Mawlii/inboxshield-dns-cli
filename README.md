@@ -116,3 +116,8 @@ Lookups go directly from your machine to Cloudflare DNS-over-HTTPS (`https://clo
 ## License
 
 [MIT](LICENSE) (c) 2026 J.A. Miller / Mawlii Digital
+
+## Follow & Subscribe
+
+- Follow `@mawliidigital` on X: https://x.com/mawliidigital
+- Subscribe on YouTube: https://www.youtube.com/@mawliidigital?sub_confirmation=1
